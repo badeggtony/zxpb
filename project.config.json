@@ -1,0 +1,23 @@
+{
+  "description": "爆仓啦 - 快递分拣消除小游戏",
+  "compileType": "game",
+  "libVersion": "3.5.7",
+  "appid": "touristappid",
+  "projectname": "baocangla",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": false,
+    "postcss": false,
+    "minified": false,
+    "newFeature": true,
+    "autoAudits": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": false,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": false,
+    "minifyWXML": false
+  },
+  "condition": {}
+}
